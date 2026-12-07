@@ -171,10 +171,6 @@
   "sector": "Utilities",
   "subIndustry": "Electric Utilities"
  },
- "AES": {
-  "sector": "Utilities",
-  "subIndustry": "Independent Power Producers & Energy Traders"
- },
  "AESI": {
   "sector": "Energy",
   "subIndustry": "Oil & Gas Equipment & Services"
@@ -1377,7 +1373,7 @@
  },
  "CSL": {
   "sector": "Industrials",
-  "subIndustry": "Industrial Conglomerates"
+  "subIndustry": "Building Products[5]"
  },
  "CSR": {
   "sector": "Real Estate",
@@ -3147,10 +3143,6 @@
   "sector": "Industrials",
   "subIndustry": "Industrial Machinery & Supplies & Components"
  },
- "LEG": {
-  "sector": "Consumer Discretionary",
-  "subIndustry": "Home Furnishings"
- },
  "LEN": {
   "sector": "Consumer Discretionary",
   "subIndustry": "Homebuilding"
@@ -4233,7 +4225,7 @@
  },
  "PINS": {
   "sector": "Communication Services",
-  "subIndustry": "Interactive Home Entertainment"
+  "subIndustry": "Interactive Media & Services[26]"
  },
  "PIPR": {
   "sector": "Financials",
@@ -4575,6 +4567,10 @@
   "sector": "Real Estate",
   "subIndustry": "Hotel & Resort REITs"
  },
+ "RIG": {
+  "sector": "Energy",
+  "subIndustry": "Oil & Gas Drilling[29]"
+ },
  "RITM": {
   "sector": "Financials",
   "subIndustry": "Mortgage REITs"
@@ -4582,6 +4578,10 @@
  "RJF": {
   "sector": "Financials",
   "subIndustry": "Investment Banking & Brokerage"
+ },
+ "RKT": {
+  "sector": "Financials",
+  "subIndustry": "Commercial & Residential Mortgage Finance"
  },
  "RL": {
   "sector": "Consumer Discretionary",
@@ -5131,10 +5131,6 @@
   "sector": "Financials",
   "subIndustry": "Regional Banks"
  },
- "TCBI": {
-  "sector": "Financials",
-  "subIndustry": "Regional Banks"
- },
  "TDC": {
   "sector": "Information Technology",
   "subIndustry": "IT Consulting & Other Services"
@@ -5155,13 +5151,13 @@
   "sector": "Information Technology",
   "subIndustry": "Electronic Equipment & Instruments"
  },
- "TECH": {
-  "sector": "Health Care",
-  "subIndustry": "Life Sciences Tools & Services"
- },
  "TEL": {
   "sector": "Information Technology",
   "subIndustry": "Electronic Manufacturing Services"
+ },
+ "TENB": {
+  "sector": "Information Technology",
+  "subIndustry": "Application Software"
  },
  "TER": {
   "sector": "Information Technology",
@@ -5363,6 +5359,10 @@
   "sector": "Information Technology",
   "subIndustry": "Systems Software"
  },
+ "TXCP[35]": {
+  "sector": "Financials",
+  "subIndustry": "Regional Banks"
+ },
  "TXN": {
   "sector": "Information Technology",
   "subIndustry": "Semiconductors"
@@ -5534,10 +5534,6 @@
  "VAC": {
   "sector": "Consumer Discretionary",
   "subIndustry": "Hotels, Resorts & Cruise Lines"
- },
- "VAL": {
-  "sector": "Energy",
-  "subIndustry": "Oil & Gas Drilling"
  },
  "VC": {
   "sector": "Consumer Discretionary",
