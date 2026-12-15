@@ -759,10 +759,6 @@
   "sector": "Information Technology",
   "subIndustry": "Application Software"
  },
- "BLFS": {
-  "sector": "Health Care",
-  "subIndustry": "Health Care Supplies"
- },
  "BLK": {
   "sector": "Financials",
   "subIndustry": "Asset Management & Custody Banks"
@@ -1460,10 +1456,6 @@
   "subIndustry": "Aerospace & Defense"
  },
  "CWEN": {
-  "sector": "Utilities",
-  "subIndustry": "Renewable Electricity"
- },
- "CWEN.A": {
   "sector": "Utilities",
   "subIndustry": "Renewable Electricity"
  },
@@ -2218,6 +2210,10 @@
  "FRPT": {
   "sector": "Consumer Staples",
   "subIndustry": "Packaged Foods & Meats"
+ },
+ "FRSH": {
+  "sector": "Information Technology",
+  "subIndustry": "Application Software"
  },
  "FRT": {
   "sector": "Real Estate",
@@ -3983,6 +3979,10 @@
   "sector": "Consumer Discretionary",
   "subIndustry": "Broadline Retail"
  },
+ "OLN": {
+  "sector": "Materials",
+  "subIndustry": "Diversified Chemicals"
+ },
  "OMC": {
   "sector": "Communication Services",
   "subIndustry": "Advertising"
@@ -4459,10 +4459,6 @@
   "sector": "Communication Services",
   "subIndustry": "Interactive Media & Services"
  },
- "QRVO": {
-  "sector": "Information Technology",
-  "subIndustry": "Semiconductors"
- },
  "QTWO": {
   "sector": "Information Technology",
   "subIndustry": "Application Software"
@@ -4680,6 +4676,10 @@
   "subIndustry": "Building Products"
  },
  "RUSHA": {
+  "sector": "Industrials",
+  "subIndustry": "Construction Machinery & Heavy Transportation Equipment"
+ },
+ "RUSHB": {
   "sector": "Industrials",
   "subIndustry": "Construction Machinery & Heavy Transportation Equipment"
  },
@@ -5359,7 +5359,7 @@
   "sector": "Information Technology",
   "subIndustry": "Systems Software"
  },
- "TXCP[35]": {
+ "TXCP": {
   "sector": "Financials",
   "subIndustry": "Regional Banks"
  },
@@ -5806,6 +5806,10 @@
  "WING": {
   "sector": "Consumer Discretionary",
   "subIndustry": "Restaurants"
+ },
+ "WK": {
+  "sector": "Information Technology",
+  "subIndustry": "Application Software"
  },
  "WKC": {
   "sector": "Energy",
