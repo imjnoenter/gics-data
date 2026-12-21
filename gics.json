@@ -59,10 +59,6 @@
   "sector": "Health Care",
   "subIndustry": "Health Care Equipment"
  },
- "ACA": {
-  "sector": "Industrials",
-  "subIndustry": "Construction & Engineering"
- },
  "ACAD": {
   "sector": "Health Care",
   "subIndustry": "Pharmaceuticals"
@@ -2530,6 +2526,10 @@
  "HGV": {
   "sector": "Consumer Discretionary",
   "subIndustry": "Hotels, Resorts & Cruise Lines"
+ },
+ "HHH": {
+  "sector": "Real Estate",
+  "subIndustry": "Real Estate Development"
  },
  "HIG": {
   "sector": "Financials",
