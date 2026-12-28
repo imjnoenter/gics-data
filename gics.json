@@ -51,10 +51,6 @@
   "sector": "Consumer Discretionary",
   "subIndustry": "Hotels, Resorts & Cruise Lines"
  },
- "ABR": {
-  "sector": "Financials",
-  "subIndustry": "Mortgage REITs"
- },
  "ABT": {
   "sector": "Health Care",
   "subIndustry": "Health Care Equipment"
@@ -459,10 +455,6 @@
   "sector": "Industrials",
   "subIndustry": "Cargo Ground Transportation"
  },
- "ARE": {
-  "sector": "Real Estate",
-  "subIndustry": "Office REITs"
- },
  "ARES": {
   "sector": "Financials",
   "subIndustry": "Asset Management & Custody Banks"
@@ -550,6 +542,10 @@
  "AVNT": {
   "sector": "Materials",
   "subIndustry": "Specialty Chemicals"
+ },
+ "AVPT": {
+  "sector": "Information Technology",
+  "subIndustry": "Systems Software"
  },
  "AVT": {
   "sector": "Information Technology",
@@ -2679,6 +2675,10 @@
   "sector": "Health Care",
   "subIndustry": "Managed Health Care"
  },
+ "HURN": {
+  "sector": "Industrials",
+  "subIndustry": "Research & Consulting Services"
+ },
  "HWC": {
   "sector": "Financials",
   "subIndustry": "Regional Banks"
@@ -2775,9 +2775,9 @@
   "sector": "Financials",
   "subIndustry": "Regional Banks"
  },
- "INDV": {
-  "sector": "Health Care",
-  "subIndustry": "Pharmaceuticals"
+ "INGM": {
+  "sector": "Information Technology",
+  "subIndustry": "Technology Distributors"
  },
  "INGR": {
   "sector": "Consumer Staples",
@@ -2962,10 +2962,6 @@
  "KBH": {
   "sector": "Consumer Discretionary",
   "subIndustry": "Homebuilding"
- },
- "KBR": {
-  "sector": "Industrials",
-  "subIndustry": "Diversified Support Services"
  },
  "KD": {
   "sector": "Information Technology",
@@ -3215,6 +3211,10 @@
   "sector": "Financials",
   "subIndustry": "Multi-line Insurance"
  },
+ "LNG": {
+  "sector": "Energy",
+  "subIndustry": "Oil & Gas Storage & Transportation"
+ },
  "LNN": {
   "sector": "Materials",
   "subIndustry": "Agricultural & Farm Machinery"
@@ -3226,6 +3226,10 @@
  "LNTH": {
   "sector": "Health Care",
   "subIndustry": "Health Care Supplies"
+ },
+ "LOAR": {
+  "sector": "Industrials",
+  "subIndustry": "Aerospace & Defense"
  },
  "LOPE": {
   "sector": "Consumer Discretionary",
@@ -3294,10 +3298,6 @@
  "LW": {
   "sector": "Consumer Staples",
   "subIndustry": "Packaged Foods & Meats"
- },
- "LXP": {
-  "sector": "Real Estate",
-  "subIndustry": "Diversified REITs"
  },
  "LYB": {
   "sector": "Materials",
@@ -3447,6 +3447,10 @@
   "sector": "Consumer Discretionary",
   "subIndustry": "Casinos & Gaming"
  },
+ "MGRC": {
+  "sector": "Industrials",
+  "subIndustry": "Environmental & Facilities Services"
+ },
  "MGY": {
   "sector": "Energy",
   "subIndustry": "Oil & Gas Exploration & Production"
@@ -3527,10 +3531,6 @@
   "sector": "Financials",
   "subIndustry": "Financial Exchanges & Data"
  },
- "MOS": {
-  "sector": "Materials",
-  "subIndustry": "Fertilizers & Agricultural Chemicals"
- },
  "MP": {
   "sector": "Materials",
   "subIndustry": "Diversified Metals & Mining"
@@ -3596,6 +3596,10 @@
   "subIndustry": "Systems Software"
  },
  "MSGK": {
+  "sector": "Communication Services",
+  "subIndustry": "Movies & Entertainment"
+ },
+ "MSGR": {
   "sector": "Communication Services",
   "subIndustry": "Movies & Entertainment"
  },
@@ -4127,10 +4131,6 @@
   "sector": "Utilities",
   "subIndustry": "Multi-Utilities"
  },
- "PCRX": {
-  "sector": "Health Care",
-  "subIndustry": "Pharmaceuticals"
- },
  "PCTY": {
   "sector": "Industrials",
   "subIndustry": "Human Resource & Employment Services"
@@ -4470,10 +4470,6 @@
  "RAL": {
   "sector": "Information Technology",
   "subIndustry": "Electronic Equipment & Instruments"
- },
- "RAMP": {
-  "sector": "Information Technology",
-  "subIndustry": "Application Software"
  },
  "RBA": {
   "sector": "Industrials",
@@ -5014,6 +5010,10 @@
  "SSD": {
   "sector": "Industrials",
   "subIndustry": "Building Products"
+ },
+ "SSNC": {
+  "sector": "Industrials",
+  "subIndustry": "Research & Consulting Services"
  },
  "ST": {
   "sector": "Industrials",
@@ -5794,10 +5794,6 @@
  "WHD": {
   "sector": "Energy",
   "subIndustry": "Oil & Gas Equipment & Services"
- },
- "WHR": {
-  "sector": "Consumer Discretionary",
-  "subIndustry": "Household Appliances"
  },
  "WINA": {
   "sector": "Consumer Discretionary",
